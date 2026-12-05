@@ -6,4 +6,4 @@ Abra `index.html` no navegador para visualizar a página. A foto e as fontes est
 
 ## Links do evento
 
-No `index.html`, adicione `href` com a URL do checkout em `link-pagamento` e a URL complementar em `link-final`. Ao configurar cada um, remova `role="link"` e `aria-disabled="true"` daquele elemento. O texto “Mais informações” pode ser ajustado para descrever o destino do segundo link.
+“Ir para o pagamento” e “Mais informações” levam à [página do ingresso na Citrine](https://citrineloja.com.br/produtos/lancamento-azzure-club-deboxe-15ict/).
