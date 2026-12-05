@@ -6,4 +6,4 @@ Abra `index.html` no navegador para visualizar a página. A foto e as fontes est
 
 ## Links do evento
 
-“Ir para o pagamento” e “Mais informações” levam à [página do ingresso na Citrine](https://citrineloja.com.br/produtos/lancamento-azzure-club-deboxe-15ict/).
+“Garantir ingresso exclusivo” e “Mais informações” levam à [página do ingresso na Citrine](https://citrineloja.com.br/produtos/lancamento-azzure-club-deboxe-15ict/).
